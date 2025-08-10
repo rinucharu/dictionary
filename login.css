@@ -1,0 +1,21 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.box{
+ background-color: transparent;
+ backdrop-filter: blur(10px);
+   background: #093028; /* fallback for old browsers */
+  background: -webkit-linear-gradient(
+    to bottom,
+    #237a57,
+    #093028
+  ); /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(
+    to bottom,
+    #237a57,
+    #093028
+  );
+}
